@@ -3,7 +3,7 @@
 
 package:
   name: r-baseset
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 51506df115765a5a07d0ec674377ec11b0a1006c3dda7df0e82de373034156cc
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
